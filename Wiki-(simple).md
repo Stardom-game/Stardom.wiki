@@ -1,46 +1,97 @@
 1.	main.py
+
 	•	Overview: Central script managing game initiation and the main game loop.
+
 	•	run() function: Manages different game modes, UI updates, and controls.
+
+
 2.	serialiser.py
+
 	•	Overview: Handles saving/loading game data.
+
 	•	Functions:
+
 	•	jsonDump(): Serialises game data to JSON.
+
 	•	jsonRead(): Reads and deserialises JSON data.
+
 	•	save(): Initiates the save process.
+
 	•	load(): Loads saved data and updates the game state.
+
+
 3.	ui_elements.py
+
 	•	Overview: Provides graphical UI components.
+
 	•	Class: Button for creating interactive buttons with various customisation options.
+
+
 4.	ui.py
+
 	•	Overview: Manages the user interface, game mode transitions, and background music.
+
 	•	Functions:
+
 	•	close(): Handles quit events.
+
 	•	menu_action() and build_action(): Switches to “building” mode and loads specific background music.
+
 	•	setup(): Sets up the game window and initial mode.
+
 	•	update(), update_mouse(): General UI updates and mouse tracking.
+
+
 5.	variables.py
+
 	•	Overview: Defines core variables and constants for game settings and UI.
+
 	•	Key Variables: Game mode, display settings, colour constants, UI elements, and physics settings.
+
+
 6.	planets.py
+
 	•	Overview: Manages planetary objects in the game.
+
 	•	Functions:
+
 	•	setup(): Initialises planets.
+
 	•	update(): Updates all planets in the game.
+
+
 7.	physics.py
+
 	•	Overview: Provides physics-related functions, like distance and angle calculations.
+
 	•	Functions:
+
 	•	ballistics(): Placeholder for future ballistic calculations.
+
 	•	distance(), angle_of_vector(), rotate_vector(): Mathematical functions for game physics.
+
+
 8.	camera.py
+
 	•	Overview: Controls the game’s camera view and zoom.
+
 	•	Functions:
+
 	•	update(): Adjusts the camera position and zoom based on the selected object and mouse input.
 
+
+
 9.	rocketbuildui.py
+
 	Overview: Manages UI for the rocket-building feature.
+
 	    •	make_part(part): Starts creating a rocket part and adds it to the build.
+
 	    •	back(): Returns to the main menu.
+
 	    •	Full function inspection was still in progress.
+
+
 
 Overview
 
