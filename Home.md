@@ -24,7 +24,7 @@ circle: a boolean which specifies whether the object is a circle or not. If so, 
 
 ### `create_block(image, x, y, width, height, mass, elasticity, rotation, override_id)`
 
-Creates both a Physics Object and a Pygame Rect at the same position (a "block"), with the following parameters:
+Creates an image [0] Physics Object [1] and a Pygame Rect [2] at the same position (a "block"), with the following parameters:
 
 image: the name of the image file. Ensure that this image is in the images dictionary in variables.
 
